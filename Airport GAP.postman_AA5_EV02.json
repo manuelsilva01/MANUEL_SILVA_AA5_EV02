@@ -1,0 +1,245 @@
+{
+  "info": {
+    "_postman_id": "00ea63b5-4791-4bcc-bc14-4fb307dbc7b0",
+    "name": "Airport GAP",
+    "schema": "https://schema.getpostman.com/json/collection/v2.1.0/collection.json",
+    "_exporter_id": "52469926",
+    "_collection_link": "https://go.postman.co/collection/52469926-00ea63b5-4791-4bcc-bc14-4fb307dbc7b0?source=collection_link"
+  },
+  "item": [
+    {
+      "name": "/Airports",
+      "request": {
+        "auth": {
+          "type": "noauth"
+        },
+        "method": "GET",
+        "header": [],
+        "url": {
+          "raw": "https://airportgap.com/api/airports",
+          "protocol": "https",
+          "host": [
+            "airportgap",
+            "com"
+          ],
+          "path": [
+            "api",
+            "airports"
+          ]
+        }
+      },
+      "response": []
+    },
+    {
+      "name": "/Airports Favorites",
+      "request": {
+        "auth": {
+          "type": "bearer",
+          "bearer": [
+            {
+              "key": "token",
+              "value": "5WS9HtkEg5iCs74MusM1bjrz",
+              "type": "string"
+            }
+          ]
+        },
+        "method": "POST",
+        "header": [],
+        "body": {
+          "mode": "raw",
+          "raw": "{\r\n \"airport_id\": \"YCB\",   \r\n \"note\" :\"This a test note\"\r\n}\r\n",
+          "options": {
+            "raw": {
+              "language": "json"
+            }
+          }
+        },
+        "url": {
+          "raw": "https://airportgap.com/api/favorites",
+          "protocol": "https",
+          "host": [
+            "airportgap",
+            "com"
+          ],
+          "path": [
+            "api",
+            "favorites"
+          ]
+        }
+      },
+      "response": []
+    },
+    {
+      "name": "/Airports favorites",
+      "request": {
+        "auth": {
+          "type": "bearer",
+          "bearer": [
+            {
+              "key": "token",
+              "value": "5WS9HtkEg5iCs74MusM1bjrz",
+              "type": "string"
+            }
+          ]
+        },
+        "method": "GET",
+        "header": [],
+        "url": {
+          "raw": "https://airportgap.com/api/favorites",
+          "protocol": "https",
+          "host": [
+            "airportgap",
+            "com"
+          ],
+          "path": [
+            "api",
+            "favorites"
+          ]
+        }
+      },
+      "response": []
+    },
+    {
+      "name": "/Airports favorites",
+      "request": {
+        "auth": {
+          "type": "bearer",
+          "bearer": [
+            {
+              "key": "token",
+              "value": "5WS9HtkEg5iCs74MusM1bjrz",
+              "type": "string"
+            }
+          ]
+        },
+        "method": "PATCH",
+        "header": [],
+        "body": {
+          "mode": "raw",
+          "raw": "{\r\n\"note\": \"Este es el Aereopuerto El Dorado\"\r\n}",
+          "options": {
+            "raw": {
+              "language": "json"
+            }
+          }
+        },
+        "url": {
+          "raw": "https://airportgap.com/api/favorites/43939",
+          "protocol": "https",
+          "host": [
+            "airportgap",
+            "com"
+          ],
+          "path": [
+            "api",
+            "favorites",
+            "43939"
+          ]
+        }
+      },
+      "response": []
+    },
+    {
+      "name": "/Airports favorite ID",
+      "request": {
+        "auth": {
+          "type": "bearer",
+          "bearer": [
+            {
+              "key": "token",
+              "value": "5WS9HtkEg5iCs74MusM1bjrz",
+              "type": "string"
+            }
+          ]
+        },
+        "method": "DELETE",
+        "header": [],
+        "body": {
+          "mode": "raw",
+          "raw": "",
+          "options": {
+            "raw": {
+              "language": "json"
+            }
+          }
+        },
+        "url": {
+          "raw": "https://airportgap.com/api/favorites/43934",
+          "protocol": "https",
+          "host": [
+            "airportgap",
+            "com"
+          ],
+          "path": [
+            "api",
+            "favorites",
+            "43934"
+          ]
+        }
+      },
+      "response": []
+    },
+    {
+      "name": "/Airports ID",
+      "request": {
+        "auth": {
+          "type": "bearer",
+          "bearer": [
+            {
+              "key": "token",
+              "value": "5WS9HtkEg5iCs74MusM1bjrz",
+              "type": "string"
+            }
+          ]
+        },
+        "method": "GET",
+        "header": [],
+        "url": {
+          "raw": "https://airportgap.com/api/airports/KIX",
+          "protocol": "https",
+          "host": [
+            "airportgap",
+            "com"
+          ],
+          "path": [
+            "api",
+            "airports",
+            "KIX"
+          ]
+        }
+      },
+      "response": []
+    },
+    {
+      "name": "/Airports_Limpiar todo",
+      "request": {
+        "auth": {
+          "type": "bearer",
+          "bearer": [
+            {
+              "key": "token",
+              "value": "5WS9HtkEg5iCs74MusM1bjrz",
+              "type": "string"
+            }
+          ]
+        },
+        "method": "DELETE",
+        "header": [],
+        "url": {
+          "raw": "https://airportgap.com/api/favorites/clear_all",
+          "protocol": "https",
+          "host": [
+            "airportgap",
+            "com"
+          ],
+          "path": [
+            "api",
+            "favorites",
+            "clear_all"
+          ]
+        }
+      },
+      "response": []
+    }
+  ]
+}
